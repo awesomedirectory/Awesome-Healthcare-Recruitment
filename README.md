@@ -23,6 +23,7 @@ This list covers the entire spectrum of medical hiring, from physician sourcing 
 * [Doximity Talent Finder](https://talent.doximity.com) - The leading professional medical network for physician recruitment.
 * [PracticeMatch](https://www.practicematch.com) - Physician database and career center for in-house recruiters.
 * [NEJM CareerCenter](https://www.nejmcareercenter.org) - Recruitment service provided by the New England Journal of Medicine.
+* [How to download NPI registry provider lists by state and specialty](https://github.com/Git2TheChoppa/public-data-desk-examples/blob/main/guides/download-npi-registry-providers-by-state-and-specialty.md) - Free guide and Python script for exporting healthcare providers from the official CMS NPI Registry.
 
 ## Nurse Staffing & Travel Nursing
 *Platforms for per diem, travel, and permanent nursing placements.*
